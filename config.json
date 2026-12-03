@@ -1,7 +1,7 @@
 {
     "informacion": {
-        "nombre_negocio": "Celulares ROJAS",
-        "titulo_principal": "CENTRO DE ESPECIALIDADES TECNICAS",
+        "nombre_negocio": "CENTRO DE ESPECIALIDADES TECNICAS",
+        "titulo_principal": "ROJAS",
         "descripcion": "Borrado de cuenta, Cambio de Pantallas, Pin de carga, borrado de patron.",
         "whatsapp": "69031500",
         "catalogo": "https://photos.app.goo.gl/7bSpbY5goPURdPUP8",
@@ -18,5 +18,5 @@
     "carrusel_principal": [],
     "botones": [],
     "plantilla": "Moderna",
-    "cloudflare_url": "https://centro-de-especializaciones-tecnicas.pages.dev"
+    "cloudflare_url": "https://celulares-rojas.pages.dev"
 }
